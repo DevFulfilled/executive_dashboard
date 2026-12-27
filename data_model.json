@@ -1,0 +1,858 @@
+{
+    "associations": [
+        {
+            "fields": [
+                "CustKeyAR"
+            ],
+            "tables": [
+                "ARSummary",
+                "ARSummary-1",
+                "CustomerMap"
+            ]
+        },
+        {
+            "fields": [
+                "AccountGroup"
+            ],
+            "tables": [
+                "AccountGroupMaster",
+                "AccountMaster"
+            ]
+        },
+        {
+            "fields": [
+                "Account"
+            ],
+            "tables": [
+                "AccountMaster",
+                "Accounts",
+                "Expenses"
+            ]
+        },
+        {
+            "fields": [
+                "MonthlyRegionKey"
+            ],
+            "tables": [
+                "Budget",
+                "Expenses",
+                "FactTable"
+            ]
+        },
+        {
+            "fields": [
+                "YYYYMM"
+            ],
+            "tables": [
+                "Calendar",
+                "FactTable",
+                "HistoryFlag"
+            ]
+        },
+        {
+            "fields": [
+                "Segment"
+            ],
+            "tables": [
+                "ChannelMaster",
+                "CustomerMaster"
+            ]
+        },
+        {
+            "fields": [
+                "Address Number"
+            ],
+            "tables": [
+                "CustomerAddressMaster",
+                "CustomerMaster",
+                "FactTable"
+            ]
+        },
+        {
+            "fields": [
+                "CustKey"
+            ],
+            "tables": [
+                "CustomerMap",
+                "FactTable"
+            ]
+        },
+        {
+            "fields": [
+                "Sales Rep"
+            ],
+            "tables": [
+                "CustomerMaster",
+                "SalesRepMaster"
+            ]
+        },
+        {
+            "fields": [
+                "Line Desc 1"
+            ],
+            "tables": [
+                "FactTable",
+                "InventoryBalances"
+            ]
+        },
+        {
+            "fields": [
+                "Item-Branch Key"
+            ],
+            "tables": [
+                "FactTable",
+                "ItemBranchMaster"
+            ]
+        },
+        {
+            "fields": [
+                "Short Name"
+            ],
+            "tables": [
+                "ItemBranchMaster",
+                "ItemMaster"
+            ]
+        },
+        {
+            "fields": [
+                "Product Group"
+            ],
+            "tables": [
+                "ItemMaster",
+                "ProductGroupMaster"
+            ]
+        },
+        {
+            "fields": [
+                "Product Sub Group"
+            ],
+            "tables": [
+                "ItemMaster",
+                "ProductSubGroupMaster"
+            ]
+        },
+        {
+            "fields": [
+                "Product Type"
+            ],
+            "tables": [
+                "ItemMaster",
+                "ProductTypeMaster"
+            ]
+        }
+    ],
+    "success": true,
+    "tables": [
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "CustKeyAR",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ARGross",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "AROpen",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ARCurrent",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "AR1-30",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "AR31-60",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "AR60+",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ARCredit",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ARSalesPerDay",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ARAvgBal",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ARSummary",
+            "position": {
+                "x": 320,
+                "y": 24
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "CustKeyAR",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ARAge",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ARAgeBal",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ARSummary-1",
+            "position": {
+                "x": 96,
+                "y": 24
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "AccountGroup",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "AccountGroupDesc",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "AccountGroupMaster",
+            "position": {
+                "x": 1391,
+                "y": 616
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "AccountGroup",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Account",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "AccountMaster",
+            "position": {
+                "x": 1286,
+                "y": 372
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Account",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "AccountDesc",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "Accounts",
+            "position": {
+                "x": 1265,
+                "y": 847
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "MonthlyRegionKey",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Budget Amount",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "Budget",
+            "position": {
+                "x": 1045,
+                "y": 928
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "YYYYMM",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Fiscal Quarter",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "FiscalMonthNum",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Fiscal Year",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "FiscalMonth",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "FiscalRollQt",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "Calendar",
+            "position": {
+                "x": 820,
+                "y": 832
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Segment",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "SegmentDesc",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "SegmentGroup",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ChannelMaster",
+            "position": {
+                "x": 24,
+                "y": 582
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Address Number",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Customer Address 1",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Zip Code",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "CustomerAddressMaster",
+            "position": {
+                "x": 153,
+                "y": 904
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "CustKeyAR",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "CustKey",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "CustomerMap",
+            "position": {
+                "x": 542,
+                "y": 266
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Sales Rep",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Segment",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Address Number",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Business Family",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Customer",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Customer Number",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Customer Type",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Distribution Channel Mgr",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Division",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Phone",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Region Code",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Regional Sales Mgr",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Zone Mgr",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "CustomerMaster",
+            "position": {
+                "x": 282,
+                "y": 483
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Account",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "MonthlyRegionKey",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ExpenseActual",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ExpenseBudget",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "Expenses",
+            "position": {
+                "x": 1050,
+                "y": 610
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Line Desc 1",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "CustKey",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Item-Branch Key",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Address Number",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "MonthlyRegionKey",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "YYYYMM",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Region",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Invoice Number",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Late Shipment",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Open Order Amount",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Order Number",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Order Status",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "OrderDate",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "OrderID",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "OrderStat",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Promised Delivery Date",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Sales Amount",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Sales Cost Amount",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Sales Margin Amount",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Sales Price",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Sales Quantity",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Ship To",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "FactTable",
+            "position": {
+                "x": 608,
+                "y": 526
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "YYYYMM",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "_HistoryFlag",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "HistoryFlag",
+            "position": {
+                "x": 456,
+                "y": 928
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Line Desc 1",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ClassTurns",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "ThroughputQty",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "CostPrice",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "StockOH",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "InventoryBalances",
+            "position": {
+                "x": 730,
+                "y": 24
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Short Name",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Item-Branch Key",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ItemBranchMaster",
+            "position": {
+                "x": 836,
+                "y": 461
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Product Sub Group",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Product Group",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Product Type",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Short Name",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Product Line",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ItemMaster",
+            "position": {
+                "x": 1064,
+                "y": 265
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Product Group",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Product Group Desc",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ProductGroupMaster",
+            "position": {
+                "x": 953,
+                "y": 24
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Product Sub Group",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Product Sub Group Desc",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ProductSubGroupMaster",
+            "position": {
+                "x": 1175,
+                "y": 24
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Product Type",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Product Type Desc",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "ProductTypeMaster",
+            "position": {
+                "x": 1391,
+                "y": 125
+            },
+            "synthetic": false
+        },
+        {
+            "fields": [
+                {
+                    "key_type": "ANY_KEY",
+                    "name": "Sales Rep",
+                    "synthetic": false
+                },
+                {
+                    "key_type": "NOT_KEY",
+                    "name": "Sales Rep Name",
+                    "synthetic": false
+                }
+            ],
+            "loose": false,
+            "name": "SalesRepMaster",
+            "position": {
+                "x": 24,
+                "y": 309
+            },
+            "synthetic": false
+        }
+    ]
+}
